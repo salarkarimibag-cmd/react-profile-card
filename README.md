@@ -2,10 +2,6 @@
 
 A responsive profile card built with React, Framer Motion and Tailwind CSS.
 
-## 🖥️ Live Demo
-
-[View Demo](https://salarkarimibag-cmd.github.io/image-gallery-swiper)
-
 ## 📸 Screenshot
 
 ![Profile Card Preview](./src/assets/images/Profile.jpeg)
